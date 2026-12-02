@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="f1t">
+<title id="f1t">Profile, classify by the profile signature, fix, and profile again</title>
+<style>
+  .bg { fill: #0d1117; }
+  .panel { fill: #161b22; stroke: #3d444d; stroke-width: 1.5; }
+  .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+  .m { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9198a1; }
+  .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+  .h { font-weight: 600; }
+  .hot { fill: #ff8a4c; }
+  .hottext { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ff8a4c; font-weight: 600; }
+  .net { fill: #4493f8; }
+  .lane { fill: none; stroke: #3d444d; stroke-width: 1.5; }
+  .arrow { fill: none; stroke: #9198a1; stroke-width: 2; }
+  .ahead { fill: #9198a1; }
+  .node-hot { fill: #3a1d10; stroke: #ff8a4c; stroke-width: 2.5; }
+  .node-cool { fill: #0d1117; stroke: #6e7681; stroke-width: 1.5; stroke-dasharray: 6 4; }
+  .edge-hot { stroke: #ff8a4c; stroke-width: 2.5; }
+  .edge-cool { stroke: #6e7681; stroke-width: 1.5; stroke-dasharray: 6 4; }
+  .lbl-hot { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; font-weight: 600; }
+  .lbl-cool { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9198a1; }
+  .chip { fill: #0d1117; stroke: #3d444d; stroke-width: 1.5; }
+</style>
+<rect class="bg" width="1200" height="660"/>
+<text class="t h" x="40" y="58" font-size="19">1  Profile</text>
+<text class="t h" x="300" y="58" font-size="19">2  Read the class from the profile</text>
+<text class="t h" x="800" y="58" font-size="19">3  Apply the matching fix</text>
+<rect class="panel" x="40" y="90" width="210" height="396" rx="10"/>
+<text class="m" x="62" y="124" font-size="16">Record the slow</text>
+<text class="m" x="62" y="147" font-size="16">interaction on its</text>
+<text class="m" x="62" y="170" font-size="16">real path with:</text>
+<text class="t" x="62" y="213" font-size="16">React DevTools</text>
+<text class="t" x="62" y="236" font-size="16">Profiler</text>
+<text class="t" x="62" y="279" font-size="16">Highlight updates</text>
+<text class="code" x="62" y="322" font-size="15">React.Profiler</text>
+<text class="code" x="62" y="345" font-size="15">onRender</text>
+<text class="t" x="62" y="388" font-size="16">frame stats and</text>
+<text class="t" x="62" y="411" font-size="16">a system trace</text>
+<rect class="panel" x="300" y="90" width="460" height="120" rx="10"/>
+<text class="t h" x="320" y="120" font-size="18">Re-render loop</text>
+<text class="m" x="320" y="144" font-size="15">many short commits while nothing on screen changes</text>
+<text class="m" x="320" y="177" font-size="14">JS</text>
+<rect class="lane" x="360" y="160" width="380" height="22" rx="3"/>
+<rect class="hot" x="372.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="396.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="421.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="445.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="470.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="494.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="519.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="543.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="568.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="592.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="617.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="641.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="666.0" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="690.5" y="163" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="715.0" y="163" width="7" height="16" rx="1.5"/>
+<line class="arrow" x1="252" y1="150.0" x2="287.0" y2="150.0"/><polygon class="ahead" points="298,150.0 287.0,144.0 287.0,156.0"/>
+<line class="arrow" x1="762" y1="150.0" x2="787.0" y2="150.0"/><polygon class="ahead" points="798,150.0 787.0,144.0 787.0,156.0"/>
+<rect class="panel" x="300" y="228" width="460" height="120" rx="10"/>
+<text class="t h" x="320" y="258" font-size="18">One heavy render</text>
+<text class="m" x="320" y="282" font-size="15">few commits, one long one: a big mount or work in render</text>
+<text class="m" x="320" y="315" font-size="14">JS</text>
+<rect class="lane" x="360" y="298" width="380" height="22" rx="3"/>
+<rect class="hot" x="374" y="301" width="7" height="16" rx="1.5"/>
+<rect class="hot" x="420" y="301" width="250" height="16" rx="2"/>
+<rect class="hot" x="700" y="301" width="7" height="16" rx="1.5"/>
+<line class="arrow" x1="252" y1="288.0" x2="287.0" y2="288.0"/><polygon class="ahead" points="298,288.0 287.0,282.0 287.0,294.0"/>
+<line class="arrow" x1="762" y1="288.0" x2="787.0" y2="288.0"/><polygon class="ahead" points="798,288.0 787.0,282.0 787.0,294.0"/>
+<rect class="panel" x="300" y="366" width="460" height="120" rx="10"/>
+<text class="t h" x="320" y="396" font-size="18">Not a render</text>
+<text class="m" x="320" y="420" font-size="15">JS thread idle while the screen waits on data</text>
+<text class="m" x="320" y="447" font-size="14">JS</text>
+<rect class="lane" x="360" y="436" width="380" height="16" rx="3"/>
+<rect class="hot" x="374" y="439" width="7" height="10" rx="1.5"/>
+<rect class="hot" x="716" y="439" width="7" height="10" rx="1.5"/>
+<text class="m" x="320" y="471" font-size="14">net</text>
+<rect class="lane" x="360" y="458" width="380" height="16" rx="3"/>
+<rect class="net" x="386" y="461" width="324" height="10" rx="2"/>
+<line class="arrow" x1="252" y1="426.0" x2="287.0" y2="426.0"/><polygon class="ahead" points="298,426.0 287.0,420.0 287.0,432.0"/>
+<line class="arrow" x1="762" y1="426.0" x2="787.0" y2="426.0"/><polygon class="ahead" points="798,426.0 787.0,420.0 787.0,432.0"/>
+<rect class="panel" x="800" y="90" width="360" height="120" rx="10"/>
+<text class="t h" x="820" y="120" font-size="18">Stop the loop</text>
+<text class="m" x="820" y="146" font-size="15">Ignore no-op events, return stable</text>
+<text class="m" x="820" y="167" font-size="15">selector values, keep list keys fixed</text>
+<text class="hottext" x="1140" y="196" font-size="14" text-anchor="end">patterns 1, 2, 3</text>
+<rect class="panel" x="800" y="228" width="360" height="120" rx="10"/>
+<text class="t h" x="820" y="258" font-size="18">Lighten or move the render</text>
+<text class="m" x="820" y="284" font-size="15">Mount the off-screen part after the</text>
+<text class="m" x="820" y="305" font-size="15">transition, stop the parent cascade</text>
+<text class="hottext" x="1140" y="334" font-size="14" text-anchor="end">patterns 4, 1</text>
+<rect class="panel" x="800" y="366" width="360" height="120" rx="10"/>
+<text class="t h" x="820" y="396" font-size="18">Stop waiting, don't memoize</text>
+<text class="m" x="820" y="422" font-size="15">Render from a cache or placeholder,</text>
+<text class="m" x="820" y="443" font-size="15">refetch on focus only when stale</text>
+<text class="hottext" x="1140" y="472" font-size="14" text-anchor="end">patterns 5, 6</text>
+<line class="arrow" x1="980" y1="488" x2="980.0" y2="517.0"/><polygon class="ahead" points="980,528 986.0,517.0 974.0,517.0"/>
+<rect class="panel" x="300" y="530" width="860" height="64" rx="10"/>
+<text class="t h" x="320" y="558" font-size="18">4  Profile again</text>
+<text class="m" x="320" y="580" font-size="15">Same tool, same path, same build type. Confirm on a release build. Watch motion fixes on a recording.</text>
+<path class="arrow" d="M 298 562 H 145 V 499"/>
+<polygon class="ahead" points="145,488 139,499 151,499"/>
+<text class="m" x="160" y="596" font-size="15">No clear win?</text>
+<text class="m" x="160" y="616" font-size="15">Back to step 1.</text>
+</svg>

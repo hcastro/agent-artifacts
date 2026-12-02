@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-labelledby="f2t">
+<title id="f2t">One liked row re-renders the whole tree before the fix and three components after it</title>
+<style>
+  .bg { fill: #0d1117; }
+  .panel { fill: #161b22; stroke: #3d444d; stroke-width: 1.5; }
+  .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+  .m { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9198a1; }
+  .code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #e6edf3; }
+  .h { font-weight: 600; }
+  .hot { fill: #ff8a4c; }
+  .hottext { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #ff8a4c; font-weight: 600; }
+  .net { fill: #4493f8; }
+  .lane { fill: none; stroke: #3d444d; stroke-width: 1.5; }
+  .arrow { fill: none; stroke: #9198a1; stroke-width: 2; }
+  .ahead { fill: #9198a1; }
+  .node-hot { fill: #3a1d10; stroke: #ff8a4c; stroke-width: 2.5; }
+  .node-cool { fill: #0d1117; stroke: #6e7681; stroke-width: 1.5; stroke-dasharray: 6 4; }
+  .edge-hot { stroke: #ff8a4c; stroke-width: 2.5; }
+  .edge-cool { stroke: #6e7681; stroke-width: 1.5; stroke-dasharray: 6 4; }
+  .lbl-hot { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; font-weight: 600; }
+  .lbl-cool { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #9198a1; }
+  .chip { fill: #0d1117; stroke: #3d444d; stroke-width: 1.5; }
+</style>
+<rect class="bg" width="1200" height="560"/>
+<rect class="panel" x="20" y="20" width="560" height="470" rx="12"/>
+<text class="t h" x="44" y="56" font-size="19">Before: inline props</text>
+<rect class="chip" x="44" y="74" width="512" height="34" rx="6"/>
+<text class="code" x="58" y="97" font-size="15">&lt;Row onLike={() =&gt; like(item.id)} /&gt;</text>
+<text class="m" x="44" y="134" font-size="15">A new function every render, so memo can't bail out.</text>
+<line class="edge-hot" x1="300" y1="201.0" x2="120" y2="250.0"/>
+<line class="edge-hot" x1="300" y1="201.0" x2="300" y2="250.0"/>
+<line class="edge-hot" x1="300" y1="201.0" x2="480" y2="250.0"/>
+<line class="edge-hot" x1="300" y1="290.0" x2="80" y2="350.0"/>
+<line class="edge-hot" x1="300" y1="290.0" x2="190" y2="350.0"/>
+<line class="edge-hot" x1="300" y1="290.0" x2="300" y2="350.0"/>
+<line class="edge-hot" x1="300" y1="290.0" x2="410" y2="350.0"/>
+<line class="edge-hot" x1="300" y1="290.0" x2="520" y2="350.0"/>
+<rect class="node-hot" x="215.0" y="159.0" width="170" height="42" rx="8"/>
+<text class="lbl-hot" x="300" y="185.5" font-size="16" text-anchor="middle">FeedScreen</text>
+<rect class="node-hot" x="55.0" y="250.0" width="130" height="40" rx="8"/>
+<text class="lbl-hot" x="120" y="275.5" font-size="16" text-anchor="middle">Header</text>
+<rect class="node-hot" x="235.0" y="250.0" width="130" height="40" rx="8"/>
+<text class="lbl-hot" x="300" y="275.5" font-size="16" text-anchor="middle">FeedList</text>
+<rect class="node-hot" x="415.0" y="250.0" width="130" height="40" rx="8"/>
+<text class="lbl-hot" x="480" y="275.5" font-size="16" text-anchor="middle">Composer</text>
+<rect class="node-hot" x="34.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-hot" x="80" y="375.5" font-size="16" text-anchor="middle">Row 1</text>
+<rect class="node-hot" x="144.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-hot" x="190" y="375.5" font-size="16" text-anchor="middle">Row 2</text>
+<rect class="node-hot" x="254.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-hot" x="300" y="375.5" font-size="16" text-anchor="middle">Row 3</text>
+<rect class="node-hot" x="364.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-hot" x="410" y="375.5" font-size="16" text-anchor="middle">Row 4</text>
+<rect class="node-hot" x="474.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-hot" x="520" y="375.5" font-size="16" text-anchor="middle">Row 5</text>
+<text class="hottext" x="396" y="186" font-size="15">setLikedIds</text>
+<text class="m" x="300" y="412" font-size="14" text-anchor="middle">liked</text>
+<text class="t h" x="44" y="460" font-size="22">9 of 9 components render</text>
+<rect class="panel" x="620" y="20" width="560" height="470" rx="12"/>
+<text class="t h" x="644" y="56" font-size="19">After: stable props, memoized children</text>
+<rect class="chip" x="644" y="74" width="512" height="34" rx="6"/>
+<text class="code" x="658" y="97" font-size="15">&lt;Row onLike={onLike} /&gt;  // useCallback, memo(Row)</text>
+<text class="m" x="644" y="134" font-size="15">The same props as last time, so unchanged children skip.</text>
+<line class="edge-cool" x1="900" y1="201.0" x2="720" y2="250.0"/>
+<line class="edge-hot" x1="900" y1="201.0" x2="900" y2="250.0"/>
+<line class="edge-cool" x1="900" y1="201.0" x2="1080" y2="250.0"/>
+<line class="edge-cool" x1="900" y1="290.0" x2="680" y2="350.0"/>
+<line class="edge-cool" x1="900" y1="290.0" x2="790" y2="350.0"/>
+<line class="edge-hot" x1="900" y1="290.0" x2="900" y2="350.0"/>
+<line class="edge-cool" x1="900" y1="290.0" x2="1010" y2="350.0"/>
+<line class="edge-cool" x1="900" y1="290.0" x2="1120" y2="350.0"/>
+<rect class="node-hot" x="815.0" y="159.0" width="170" height="42" rx="8"/>
+<text class="lbl-hot" x="900" y="185.5" font-size="16" text-anchor="middle">FeedScreen</text>
+<rect class="node-cool" x="655.0" y="250.0" width="130" height="40" rx="8"/>
+<text class="lbl-cool" x="720" y="275.5" font-size="16" text-anchor="middle">Header</text>
+<rect class="node-hot" x="835.0" y="250.0" width="130" height="40" rx="8"/>
+<text class="lbl-hot" x="900" y="275.5" font-size="16" text-anchor="middle">FeedList</text>
+<rect class="node-cool" x="1015.0" y="250.0" width="130" height="40" rx="8"/>
+<text class="lbl-cool" x="1080" y="275.5" font-size="16" text-anchor="middle">Composer</text>
+<rect class="node-cool" x="634.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-cool" x="680" y="375.5" font-size="16" text-anchor="middle">Row 1</text>
+<rect class="node-cool" x="744.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-cool" x="790" y="375.5" font-size="16" text-anchor="middle">Row 2</text>
+<rect class="node-hot" x="854.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-hot" x="900" y="375.5" font-size="16" text-anchor="middle">Row 3</text>
+<rect class="node-cool" x="964.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-cool" x="1010" y="375.5" font-size="16" text-anchor="middle">Row 4</text>
+<rect class="node-cool" x="1074.0" y="350.0" width="92" height="40" rx="8"/>
+<text class="lbl-cool" x="1120" y="375.5" font-size="16" text-anchor="middle">Row 5</text>
+<text class="hottext" x="996" y="186" font-size="15">setLikedIds</text>
+<text class="m" x="900" y="412" font-size="14" text-anchor="middle">liked</text>
+<text class="t h" x="644" y="460" font-size="22">3 of 9 components render</text>
+<rect class="node-hot" x="40" y="513" width="34" height="22" rx="5"/>
+<text class="t" x="86" y="529" font-size="15">renders in this commit</text>
+<rect class="node-cool" x="300" y="513" width="34" height="22" rx="5"/>
+<text class="t" x="346" y="529" font-size="15">bails out: memo saw the same props</text>
+<text class="m" x="1160" y="529" font-size="15" text-anchor="end">Liking Row 3 updates state in FeedScreen.</text>
+</svg>
