@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t d">
+<title id="t">Why a re-encode can grow the file</title>
+<desc id="d">An 85 MB VP9 reel re-encoded to H.264 at CRF 18 became 258 MB, about three times larger, because H.264 needs two to three times VP9's bitrate for the same quality. A --max-mb cap fixes the size instead and spends it with a two-pass encode.</desc>
+<defs>
+  <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4493f8"/></marker>
+  <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f85149"/></marker>
+  <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9198a1"/></marker>
+</defs>
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; fill: #e6edf3; }
+  .m { font-family: ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, monospace; }
+  .mut { fill: #9198a1; }
+  .b { font-weight: 600; }
+  .halo { paint-order: stroke; stroke: #0d1117; stroke-width: 7px; stroke-linejoin: round; }
+</style>
+<rect width="1200" height="470" rx="16" fill="#0d1117"/>
+<line x1="250.0" y1="70" x2="250.0" y2="350" stroke="#3d444d" stroke-width="1" />
+<text x="250.0" y="372" text-anchor="middle" class="mut" font-size="14">0 MB</text>
+<line x1="410.0" y1="70" x2="410.0" y2="350" stroke="#3d444d" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="410.0" y="372" text-anchor="middle" class="mut" font-size="14">50 MB</text>
+<line x1="570.0" y1="70" x2="570.0" y2="350" stroke="#3d444d" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="570.0" y="372" text-anchor="middle" class="mut" font-size="14">100 MB</text>
+<line x1="730.0" y1="70" x2="730.0" y2="350" stroke="#3d444d" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="730.0" y="372" text-anchor="middle" class="mut" font-size="14">150 MB</text>
+<line x1="890.0" y1="70" x2="890.0" y2="350" stroke="#3d444d" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="890.0" y="372" text-anchor="middle" class="mut" font-size="14">200 MB</text>
+<line x1="1050.0" y1="70" x2="1050.0" y2="350" stroke="#3d444d" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="1050.0" y="372" text-anchor="middle" class="mut" font-size="14">250 MB</text>
+<rect x="794.0" y="164" width="272.0" height="76" fill="#3a2a05" opacity="0.9"/>
+<text x="930.0" y="156" text-anchor="middle" font-size="15" style="fill:#d29922" class="b halo">H.264 needs 2× to 3× the VP9 bitrate</text>
+<text x="230" y="110" text-anchor="end" class="b" font-size="17">Download</text>
+<text x="230" y="132" text-anchor="end" class="mut" font-size="15">VP9, as served</text>
+<rect x="250" y="84" width="272.0" height="56" rx="6" fill="#0b1f3f" stroke="#4493f8" stroke-width="2"/>
+<text x="536.0" y="119" font-size="17" class="b halo">85 MB</text>
+<text x="230" y="200" text-anchor="end" class="b" font-size="17">H.264, CRF 18</text>
+<text x="230" y="222" text-anchor="end" class="mut" font-size="15">high-quality re-encode</text>
+<rect x="250" y="174" width="825.6" height="56" rx="6" fill="#161b22" stroke="#d29922" stroke-width="2"/>
+<text x="1061.6" y="209" text-anchor="end" font-size="17" class="b">258 MB · 3.0×</text>
+<text x="230" y="290" text-anchor="end" class="b" font-size="17">--max-mb 25</text>
+<text x="230" y="312" text-anchor="end" class="mut" font-size="15">two-pass to a fixed size</text>
+<rect x="250" y="264" width="80.0" height="56" rx="6" fill="#0f2f1a" stroke="#3fb950" stroke-width="2"/>
+<text x="344.0" y="290" font-size="17" class="b halo">under 25 MB</text>
+<text x="344.0" y="311" class="mut halo" font-size="15">the cap sets the bitrate, and quality is what that bitrate buys</text>
+<text x="250" y="420" font-size="15" class="mut">For sharing, about 22 MB per minute (3 Mbps) looks clean for 1080×1920 phone video. Sizes are decimal MB, as in Finder.</text>
+</svg>
