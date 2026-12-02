@@ -42,7 +42,7 @@ Use one **consistent, realistic example input** across every shot (a specific UR
 
 Prerequisites: the app pointed at the backend that has the change (the local stack when validating local work), the device unlocked and attached, the build current.
 
-- **Video or frame-by-frame**: on Android, run `adb -s SERIAL shell screenrecord --time-limit 30 /sdcard/evidence.mp4`, then `adb -s SERIAL pull /sdcard/evidence.mp4`. On web, use Playwright's `recordVideo` context option. If the `ui-recording-verification` skill is installed, use it instead, since it also analyzes the frames to confirm the behavior.
+- **Video or frame-by-frame**: on Android, run `adb -s SERIAL shell screenrecord --time-limit 30 /sdcard/evidence.mp4`, then `adb -s SERIAL pull /sdcard/evidence.mp4`. On web, use Playwright's `recordVideo` context option. If the `verify-ui-motion` skill is installed, use it instead, since it also analyzes the frames to confirm the behavior.
 - **Android screenshots**: `scripts/capture.sh <device-serial> <out.png>` (runs `adb exec-out screencap` and checks the result is a PNG). Frame with scroll or swipe so the relevant element sits cleanly in view.
 - **Wait out async UI before capturing.** Debounced previews, lazy images, and server enrichment land after a delay; capture after they settle or the shot shows a half-rendered state. A debounced link preview, for example, needs about a second after the last keystroke.
 - Drive the UI by element where you can. Run `adb -s SERIAL shell uiautomator dump /sdcard/ui.xml`, pull it, and read element bounds from it, then use `adb -s SERIAL shell input tap X Y` and `adb -s SERIAL shell input text`. If a mobile MCP server is connected, use its element-listing and tap tools by their fully qualified `Server:tool` names.
@@ -67,6 +67,6 @@ Getting media to render for a reviewer without committing it: **read `references
 
 ## Pairing
 
-- `ui-recording-verification` (optional, not in this repo): records video and analyzes frames.
+- [`verify-ui-motion`](../verify-ui-motion) (optional, in this repo): records video and analyzes frames.
 - `pull-request` (optional, not in this repo): offers this skill for user-facing changes and consumes the `## Screenshots` section.
 - `qmd-memory` (in this repo): where the durable copy can live.

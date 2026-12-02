@@ -46,6 +46,6 @@ The following requests trigger the skill:
 
 ## Related skills
 
-- `ui-recording-verification`: Optional. Records video and analyzes frames to confirm the behavior. It isn't in this repo.
+- [`verify-ui-motion`](../verify-ui-motion): Optional. Records video and analyzes frames to confirm the behavior. It's in this repo.
 - `pull-request`: Optional. Offers this skill for user-facing changes and uses its `## Screenshots` section. It isn't in this repo.
 - [`qmd-memory`](../qmd-memory): A knowledge base where the durable copy can live.
