@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 612" width="1200" height="612" font-family="-apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif" role="img">
+<title>The record, extract, diff and read loop</title>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#59636e"/></marker><clipPath id="scr"><rect x="89" y="140" width="112" height="196" rx="4"/></clipPath></defs>
+<rect width="1200" height="612" fill="#ffffff"/>
+<rect x="16" y="16" width="258" height="528" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<circle cx="46" cy="54" r="15" fill="#0969da"/>
+<text x="46" y="60" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">1</text>
+<text x="72" y="54" font-size="18" font-weight="600" fill="#1f2328">Record the</text>
+<text x="72" y="77" font-size="18" font-weight="600" fill="#1f2328">real interaction</text>
+<line x1="280" y1="280" x2="310" y2="280" stroke="#59636e" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="316" y="16" width="258" height="528" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<circle cx="346" cy="54" r="15" fill="#0969da"/>
+<text x="346" y="60" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">2</text>
+<text x="372" y="54" font-size="18" font-weight="600" fill="#1f2328">Extract frames</text>
+<text x="372" y="77" font-size="18" font-weight="600" fill="#1f2328">at a constant rate</text>
+<line x1="580" y1="280" x2="610" y2="280" stroke="#59636e" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="616" y="16" width="258" height="528" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<circle cx="646" cy="54" r="15" fill="#0969da"/>
+<text x="646" y="60" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">3</text>
+<text x="672" y="54" font-size="18" font-weight="600" fill="#1f2328">Diff each frame</text>
+<text x="672" y="77" font-size="18" font-weight="600" fill="#1f2328">against the one before</text>
+<line x1="880" y1="280" x2="910" y2="280" stroke="#59636e" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="916" y="16" width="258" height="528" rx="12" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<circle cx="946" cy="54" r="15" fill="#0969da"/>
+<text x="946" y="60" font-size="16" font-weight="700" text-anchor="middle" fill="#ffffff">4</text>
+<text x="972" y="54" font-size="18" font-weight="600" fill="#1f2328">Read the frames,</text>
+<text x="972" y="77" font-size="18" font-weight="600" fill="#1f2328">then claim</text>
+<rect x="81" y="116" width="128" height="236" rx="18" fill="#ffffff" stroke="#1f2328" stroke-width="2"/>
+<rect x="89" y="140" width="112" height="196" rx="4" fill="#ffffff" stroke="#d1d9e0"/>
+<circle cx="124" cy="128" r="4.5" fill="#cf222e"/>
+<text x="133" y="133" font-size="14" font-weight="700" fill="#cf222e">REC</text>
+<g clip-path="url(#scr)">
+<rect x="99" y="152" width="92" height="22" rx="3" fill="#e6eaef"/>
+<rect x="99" y="186" width="92" height="22" rx="3" fill="#e6eaef"/>
+<rect x="99" y="220" width="92" height="22" rx="3" fill="#e6eaef"/>
+<rect x="99" y="254" width="92" height="22" rx="3" fill="#e6eaef"/>
+<rect x="99" y="288" width="92" height="22" rx="3" fill="#e6eaef"/>
+<rect x="148" y="176" width="100" height="134" rx="6" fill="#0969da"/>
+</g>
+<line x1="114" y1="206" x2="140" y2="206" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
+<line x1="106" y1="242" x2="140" y2="242" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
+<line x1="118" y1="278" x2="140" y2="278" stroke="#0969da" stroke-width="3" stroke-linecap="round"/>
+<circle cx="116" cy="163" r="7" fill="none" stroke="#1f2328" stroke-width="2"/>
+<circle cx="116" cy="163" r="13" fill="none" stroke="#1f2328" stroke-width="1.5" opacity="0.5"/>
+<text x="36" y="396" font-size="15" font-weight="600" fill="#1f2328">Android</text>
+<text x="36" y="418" font-size="14" fill="#59636e"><tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">screenrecord</tspan> and <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">input tap</tspan></text>
+<text x="36" y="438" font-size="14" fill="#59636e">in one <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">adb shell</tspan> session</text>
+<text x="36" y="474" font-size="15" font-weight="600" fill="#1f2328">Web</text>
+<text x="36" y="496" font-size="14" fill="#59636e">Playwright <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">recordVideo</tspan></text>
+<text x="36" y="516" font-size="14" fill="#59636e">in a short script</text>
+<rect x="336" y="112" width="150" height="72" rx="4" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="372.0" y="126" width="45" height="45" rx="2" fill="#0969da"/>
+<text x="498" y="144" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#1f2328">f_0027</text>
+<text x="498" y="164" font-size="14" fill="#59636e">0.87 s</text>
+<rect x="336" y="196" width="150" height="72" rx="4" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="372.0" y="210" width="45" height="45" rx="2" fill="none" stroke="#59636e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="387.0" y="210" width="45" height="45" rx="2" fill="#0969da"/>
+<text x="498" y="228" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#1f2328">f_0028</text>
+<text x="498" y="248" font-size="14" fill="#59636e">0.90 s</text>
+<rect x="336" y="280" width="150" height="72" rx="4" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="387.0" y="294" width="45" height="45" rx="2" fill="#0969da"/>
+<text x="498" y="312" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#1f2328">f_0029</text>
+<text x="498" y="332" font-size="14" fill="#59636e">0.93 s</text>
+<rect x="336" y="396" width="150" height="72" rx="4" fill="#ffffff" stroke="#d1d9e0"/>
+<rect x="387.0" y="410" width="45" height="45" rx="2" fill="none" stroke="#59636e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<rect x="402.0" y="410" width="45" height="45" rx="2" fill="#0969da"/>
+<text x="498" y="428" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#1f2328">f_0041</text>
+<text x="498" y="448" font-size="14" fill="#59636e">1.33 s</text>
+<text x="336" y="378" font-size="14" fill="#cf222e">⋮ 11 more still frames</text>
+<text x="336" y="500" font-size="14" fill="#59636e">A gap in the recording becomes</text>
+<text x="336" y="520" font-size="14" fill="#59636e">repeated frames, so a stall shows.</text>
+<text x="636" y="134" font-size="16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#1f2328">|f(n) − f(n−1)|</text>
+<text x="636" y="158" font-size="14" fill="#59636e">per pixel, averaged over the frame</text>
+<rect x="636" y="203" width="120" height="58" rx="4" fill="#eef1f4" stroke="#d1d9e0"/>
+<rect x="664.8" y="214" width="12" height="36" fill="#0969da"/>
+<rect x="700.8" y="214" width="12" height="36" fill="#0969da"/>
+<text x="770" y="231" font-size="22" font-weight="700" fill="#0969da">62.5</text>
+<text x="770" y="253" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#59636e">27 → 28</text>
+<rect x="636" y="287" width="120" height="58" rx="4" fill="#eef1f4" stroke="#d1d9e0"/>
+<text x="770" y="315" font-size="22" font-weight="700" fill="#cf222e">0.0</text>
+<text x="770" y="337" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#59636e">28 → 29</text>
+<rect x="636" y="403" width="120" height="58" rx="4" fill="#eef1f4" stroke="#d1d9e0"/>
+<rect x="676.8" y="414" width="12" height="36" fill="#0969da"/>
+<rect x="712.8" y="414" width="12" height="36" fill="#0969da"/>
+<text x="770" y="431" font-size="22" font-weight="700" fill="#0969da">62.2</text>
+<text x="770" y="453" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#59636e">40 → 41</text>
+<text x="636" y="378" font-size="14" fill="#cf222e">⋮ 0.0 through frame 40</text>
+<text x="636" y="500" font-size="14" fill="#59636e">Lit pixels changed. Units are</text>
+<text x="636" y="520" font-size="14" fill="#59636e">0.01% of full scale.</text>
+<rect x="932" y="108" width="226" height="164" rx="8" fill="#24292f" stroke="#d1d9e0"/>
+<text x="946" y="136" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f0f3f6" xml:space="preserve">motion window</text>
+<text x="946" y="159" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f0f3f6" xml:space="preserve">  frames 15-60</text>
+<text x="946" y="182" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f0f3f6" xml:space="preserve">still run:</text>
+<text x="946" y="205" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f0f3f6" xml:space="preserve">  frames 29-40</text>
+<text x="946" y="228" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#f0f3f6" xml:space="preserve">  0.93s-1.30s</text>
+<text x="946" y="251" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#ff8182" xml:space="preserve">POSSIBLE FREEZE</text>
+<text x="932" y="300" font-size="14" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#59636e">sheet.png</text>
+<text x="1020" y="300" font-size="14" fill="#59636e">frames 21-44</text>
+<rect x="932.0" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="934.0" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="960.6" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="963.6" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="989.2" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="993.2" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="1017.8" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1022.8" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="1046.4" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1052.4" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="1075.0" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1082.0" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="1103.6" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1111.6" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="1132.2" y="312" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1142.2" y="317" width="6" height="6" fill="#0969da"/>
+<rect x="932.0" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="942.0" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="960.6" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="970.6" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="989.2" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="999.2" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="1017.8" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="1027.8" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="1046.4" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="1056.4" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="1075.0" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="1085.0" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="1103.6" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="1113.6" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="1132.2" y="334" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="1142.2" y="339" width="6" height="6" fill="#0969da"/>
+<rect x="932.0" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="942.0" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="960.6" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="970.6" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="989.2" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="999.2" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="1017.8" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#cf222e" stroke-width="2"/>
+<rect x="1027.8" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="1046.4" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1057.9" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="1075.0" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1088.0" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="1103.6" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1118.1" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="1132.2" y="356" width="24" height="16" rx="2" fill="#ffffff" stroke="#d1d9e0" stroke-width="1"/>
+<rect x="1148.2" y="361" width="6" height="6" fill="#0969da"/>
+<rect x="932" y="400" width="226" height="120" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="2"/>
+<text x="948" y="428" font-size="14" font-weight="600" fill="#59636e">CLAIM</text>
+<text x="948" y="456" font-size="17" font-weight="600" fill="#1f2328">Freeze reproduced at</text>
+<text x="948" y="480" font-size="17" font-weight="600" fill="#1f2328">frames 29-40, 0.4 s</text>
+<text x="948" y="504" font-size="14" fill="#59636e">cited from the recording</text>
+<path d="M1045.0 548 V572 H145.0 V554" fill="none" stroke="#59636e" stroke-width="2" marker-end="url(#ah)"/>
+<rect x="405.0" y="560" width="380" height="26" fill="#ffffff"/>
+<text x="595.0" y="578" font-size="15" text-anchor="middle" fill="#1f2328">For a fix, record the same repro against the new code</text>
+</svg>

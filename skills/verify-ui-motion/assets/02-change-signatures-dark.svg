@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 728" width="1200" height="728" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' role="img">
+<title>Per-frame change for smooth motion, a stutter and a freeze</title>
+<rect width="1200" height="728" fill="#0d1117"/>
+<text x="24" y="34" font-size="16" fill="#9198a1">Change from the previous frame, from <tspan font-family='ui-monospace, SFMono-Regular, Menlo, Consolas, monospace' fill="#e6edf3">analyze_recording.sh --diff</tspan> on three 30 fps test clips</text>
+<rect x="24" y="53" width="10" height="16" rx="1.5" fill="#4493f8"/>
+<text x="42" y="66" font-size="15" fill="#e6edf3">moving</text>
+<rect x="116" y="53" width="10" height="16" rx="1.5" fill="#656c76"/>
+<text x="134" y="66" font-size="15" fill="#e6edf3">below threshold</text>
+<circle cx="273" cy="61" r="5" fill="#ff7b72"/>
+<text x="286" y="66" font-size="15" fill="#e6edf3">still frame inside the motion window</text>
+<line x1="566" y1="61" x2="592" y2="61" stroke="#d29922" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="600" y="66" font-size="15" fill="#e6edf3">threshold, 15% of the peak</text>
+<text x="24" y="146" font-size="19" font-weight="600" fill="#e6edf3">Smooth</text>
+<text x="24" y="170" font-size="15" fill="#9198a1">The slide eases in and out.</text>
+<text x="24" y="200" font-size="15" font-weight="600" fill="#4493f8">motion looks continuous</text>
+<line x1="236" y1="232" x2="1176" y2="232" stroke="#3d444d" stroke-width="1.5"/>
+<rect x="292.6" y="210.1" width="11" height="21.9" rx="1.5" fill="#4493f8"/>
+<rect x="310.3" y="209.1" width="11" height="22.9" rx="1.5" fill="#4493f8"/>
+<rect x="328.0" y="189.8" width="11" height="42.2" rx="1.5" fill="#4493f8"/>
+<rect x="345.8" y="180.0" width="11" height="52.0" rx="1.5" fill="#4493f8"/>
+<rect x="363.5" y="181.0" width="11" height="51.0" rx="1.5" fill="#4493f8"/>
+<rect x="381.3" y="172.3" width="11" height="59.7" rx="1.5" fill="#4493f8"/>
+<rect x="399.0" y="162.2" width="11" height="69.8" rx="1.5" fill="#4493f8"/>
+<rect x="416.7" y="151.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="434.5" y="151.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="452.2" y="151.8" width="11" height="80.2" rx="1.5" fill="#4493f8"/>
+<rect x="469.9" y="141.3" width="11" height="90.7" rx="1.5" fill="#4493f8"/>
+<rect x="487.7" y="131.5" width="11" height="100.5" rx="1.5" fill="#4493f8"/>
+<rect x="505.4" y="131.8" width="11" height="100.2" rx="1.5" fill="#4493f8"/>
+<rect x="523.1" y="131.7" width="11" height="100.3" rx="1.5" fill="#4493f8"/>
+<rect x="540.9" y="132.8" width="11" height="99.2" rx="1.5" fill="#4493f8"/>
+<rect x="558.6" y="133.4" width="11" height="98.6" rx="1.5" fill="#4493f8"/>
+<rect x="576.3" y="122.4" width="11" height="109.6" rx="1.5" fill="#4493f8"/>
+<rect x="594.1" y="132.0" width="11" height="100.0" rx="1.5" fill="#4493f8"/>
+<rect x="611.8" y="131.7" width="11" height="100.3" rx="1.5" fill="#4493f8"/>
+<rect x="629.6" y="132.2" width="11" height="99.8" rx="1.5" fill="#4493f8"/>
+<rect x="647.3" y="133.1" width="11" height="98.9" rx="1.5" fill="#4493f8"/>
+<rect x="665.0" y="133.6" width="11" height="98.4" rx="1.5" fill="#4493f8"/>
+<rect x="682.8" y="133.6" width="11" height="98.4" rx="1.5" fill="#4493f8"/>
+<rect x="700.5" y="143.8" width="11" height="88.2" rx="1.5" fill="#4493f8"/>
+<rect x="718.2" y="151.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="736.0" y="152.0" width="11" height="80.0" rx="1.5" fill="#4493f8"/>
+<rect x="753.7" y="151.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="771.4" y="160.6" width="11" height="71.4" rx="1.5" fill="#4493f8"/>
+<rect x="789.2" y="169.9" width="11" height="62.1" rx="1.5" fill="#4493f8"/>
+<rect x="806.9" y="180.2" width="11" height="51.8" rx="1.5" fill="#4493f8"/>
+<rect x="824.7" y="181.1" width="11" height="50.9" rx="1.5" fill="#4493f8"/>
+<rect x="842.4" y="189.9" width="11" height="42.1" rx="1.5" fill="#4493f8"/>
+<rect x="860.1" y="208.6" width="11" height="23.4" rx="1.5" fill="#4493f8"/>
+<rect x="877.9" y="208.6" width="11" height="23.4" rx="1.5" fill="#4493f8"/>
+<rect x="895.6" y="219.7" width="11" height="12.3" rx="1.5" fill="#656c76"/>
+<line x1="236" y1="215.6" x2="1176" y2="215.6" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M291.2 240 V246 H890.2 V240" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<text x="590.7" y="265" font-size="14" text-anchor="middle" fill="#9198a1">motion window, frames 15-48</text>
+<text x="24" y="334" font-size="19" font-weight="600" fill="#e6edf3">Stutter</text>
+<text x="24" y="358" font-size="15" fill="#9198a1">Two holds of two frames.</text>
+<text x="24" y="388" font-size="15" font-weight="600" fill="#ff7b72">4 still frames in 2 runs</text>
+<rect x="484.3" y="304" width="35.5" height="116" fill="#3c1618"/>
+<text x="502.0" y="298" font-size="14" text-anchor="middle" fill="#ff7b72" font-weight="600">26-27</text>
+<rect x="697.1" y="304" width="35.5" height="116" fill="#3c1618"/>
+<text x="714.9" y="298" font-size="14" text-anchor="middle" fill="#ff7b72" font-weight="600">38-39</text>
+<line x1="236" y1="420" x2="1176" y2="420" stroke="#3d444d" stroke-width="1.5"/>
+<rect x="292.6" y="398.1" width="11" height="21.9" rx="1.5" fill="#4493f8"/>
+<rect x="310.3" y="397.1" width="11" height="22.9" rx="1.5" fill="#4493f8"/>
+<rect x="328.0" y="377.8" width="11" height="42.2" rx="1.5" fill="#4493f8"/>
+<rect x="345.8" y="368.0" width="11" height="52.0" rx="1.5" fill="#4493f8"/>
+<rect x="363.5" y="369.0" width="11" height="51.0" rx="1.5" fill="#4493f8"/>
+<rect x="381.3" y="360.3" width="11" height="59.7" rx="1.5" fill="#4493f8"/>
+<rect x="399.0" y="350.2" width="11" height="69.8" rx="1.5" fill="#4493f8"/>
+<rect x="416.7" y="339.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="434.5" y="339.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="452.2" y="339.8" width="11" height="80.2" rx="1.5" fill="#4493f8"/>
+<rect x="469.9" y="329.1" width="11" height="90.9" rx="1.5" fill="#4493f8"/>
+<circle cx="493.2" cy="414" r="4.5" fill="#ff7b72"/>
+<circle cx="510.9" cy="414" r="4.5" fill="#ff7b72"/>
+<rect x="523.1" y="319.8" width="11" height="100.2" rx="1.5" fill="#4493f8"/>
+<rect x="540.9" y="319.8" width="11" height="100.2" rx="1.5" fill="#4493f8"/>
+<rect x="558.6" y="319.5" width="11" height="100.5" rx="1.5" fill="#4493f8"/>
+<rect x="576.3" y="320.6" width="11" height="99.4" rx="1.5" fill="#4493f8"/>
+<rect x="594.1" y="321.4" width="11" height="98.6" rx="1.5" fill="#4493f8"/>
+<rect x="611.8" y="321.4" width="11" height="98.6" rx="1.5" fill="#4493f8"/>
+<rect x="629.6" y="311.4" width="11" height="108.6" rx="1.5" fill="#4493f8"/>
+<rect x="647.3" y="320.0" width="11" height="100.0" rx="1.5" fill="#4493f8"/>
+<rect x="665.0" y="320.3" width="11" height="99.7" rx="1.5" fill="#4493f8"/>
+<rect x="682.8" y="321.1" width="11" height="98.9" rx="1.5" fill="#4493f8"/>
+<circle cx="706.0" cy="414" r="4.5" fill="#ff7b72"/>
+<circle cx="723.7" cy="414" r="4.5" fill="#ff7b72"/>
+<rect x="736.0" y="321.6" width="11" height="98.4" rx="1.5" fill="#4493f8"/>
+<rect x="753.7" y="321.8" width="11" height="98.2" rx="1.5" fill="#4493f8"/>
+<rect x="771.4" y="331.8" width="11" height="88.2" rx="1.5" fill="#4493f8"/>
+<rect x="789.2" y="339.8" width="11" height="80.2" rx="1.5" fill="#4493f8"/>
+<rect x="806.9" y="340.3" width="11" height="79.7" rx="1.5" fill="#4493f8"/>
+<rect x="824.7" y="339.8" width="11" height="80.2" rx="1.5" fill="#4493f8"/>
+<rect x="842.4" y="348.6" width="11" height="71.4" rx="1.5" fill="#4493f8"/>
+<rect x="860.1" y="357.6" width="11" height="62.4" rx="1.5" fill="#4493f8"/>
+<rect x="877.9" y="368.2" width="11" height="51.8" rx="1.5" fill="#4493f8"/>
+<rect x="895.6" y="369.0" width="11" height="51.0" rx="1.5" fill="#4493f8"/>
+<rect x="913.3" y="377.8" width="11" height="42.2" rx="1.5" fill="#4493f8"/>
+<rect x="931.1" y="396.5" width="11" height="23.5" rx="1.5" fill="#4493f8"/>
+<rect x="948.8" y="396.6" width="11" height="23.4" rx="1.5" fill="#4493f8"/>
+<rect x="984.3" y="407.7" width="11" height="12.3" rx="1.5" fill="#656c76"/>
+<line x1="236" y1="403.7" x2="1176" y2="403.7" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M291.2 428 V434 H961.2 V428" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<text x="626.2" y="453" font-size="14" text-anchor="middle" fill="#9198a1">motion window, frames 15-52</text>
+<text x="24" y="522" font-size="19" font-weight="600" fill="#e6edf3">Freeze</text>
+<text x="24" y="546" font-size="15" fill="#9198a1">One 0.4 s stall mid-slide.</text>
+<text x="24" y="576" font-size="15" font-weight="600" fill="#ff7b72">12 still frames in 1 run</text>
+<rect x="537.5" y="492" width="212.8" height="116" fill="#3c1618"/>
+<text x="643.9" y="486" font-size="14" text-anchor="middle" fill="#ff7b72" font-weight="600">29-40</text>
+<line x1="236" y1="608" x2="1176" y2="608" stroke="#3d444d" stroke-width="1.5"/>
+<rect x="292.6" y="586.1" width="11" height="21.9" rx="1.5" fill="#4493f8"/>
+<rect x="310.3" y="585.1" width="11" height="22.9" rx="1.5" fill="#4493f8"/>
+<rect x="328.0" y="565.8" width="11" height="42.2" rx="1.5" fill="#4493f8"/>
+<rect x="345.8" y="556.0" width="11" height="52.0" rx="1.5" fill="#4493f8"/>
+<rect x="363.5" y="557.0" width="11" height="51.0" rx="1.5" fill="#4493f8"/>
+<rect x="381.3" y="548.3" width="11" height="59.7" rx="1.5" fill="#4493f8"/>
+<rect x="399.0" y="538.2" width="11" height="69.8" rx="1.5" fill="#4493f8"/>
+<rect x="416.7" y="527.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="434.5" y="527.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="452.2" y="527.8" width="11" height="80.2" rx="1.5" fill="#4493f8"/>
+<rect x="469.9" y="517.3" width="11" height="90.7" rx="1.5" fill="#4493f8"/>
+<rect x="487.7" y="507.5" width="11" height="100.5" rx="1.5" fill="#4493f8"/>
+<rect x="505.4" y="508.0" width="11" height="100.0" rx="1.5" fill="#4493f8"/>
+<rect x="523.1" y="508.0" width="11" height="100.0" rx="1.5" fill="#4493f8"/>
+<circle cx="546.4" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="564.1" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="581.8" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="599.6" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="617.3" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="635.1" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="652.8" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="670.5" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="688.3" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="706.0" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="723.7" cy="602" r="4.5" fill="#ff7b72"/>
+<circle cx="741.5" cy="602" r="4.5" fill="#ff7b72"/>
+<rect x="753.7" y="508.5" width="11" height="99.5" rx="1.5" fill="#4493f8"/>
+<rect x="771.4" y="509.3" width="11" height="98.7" rx="1.5" fill="#4493f8"/>
+<rect x="789.2" y="509.8" width="11" height="98.2" rx="1.5" fill="#4493f8"/>
+<rect x="806.9" y="499.0" width="11" height="109.0" rx="1.5" fill="#4493f8"/>
+<rect x="824.7" y="507.7" width="11" height="100.3" rx="1.5" fill="#4493f8"/>
+<rect x="842.4" y="507.8" width="11" height="100.2" rx="1.5" fill="#4493f8"/>
+<rect x="860.1" y="509.1" width="11" height="98.9" rx="1.5" fill="#4493f8"/>
+<rect x="877.9" y="509.6" width="11" height="98.4" rx="1.5" fill="#4493f8"/>
+<rect x="895.6" y="509.6" width="11" height="98.4" rx="1.5" fill="#4493f8"/>
+<rect x="913.3" y="519.8" width="11" height="88.2" rx="1.5" fill="#4493f8"/>
+<rect x="931.1" y="527.7" width="11" height="80.3" rx="1.5" fill="#4493f8"/>
+<rect x="948.8" y="528.3" width="11" height="79.7" rx="1.5" fill="#4493f8"/>
+<rect x="966.5" y="527.8" width="11" height="80.2" rx="1.5" fill="#4493f8"/>
+<rect x="984.3" y="537.0" width="11" height="71.0" rx="1.5" fill="#4493f8"/>
+<rect x="1002.0" y="545.8" width="11" height="62.2" rx="1.5" fill="#4493f8"/>
+<rect x="1019.7" y="556.0" width="11" height="52.0" rx="1.5" fill="#4493f8"/>
+<rect x="1037.5" y="557.4" width="11" height="50.6" rx="1.5" fill="#4493f8"/>
+<rect x="1055.2" y="565.9" width="11" height="42.1" rx="1.5" fill="#4493f8"/>
+<rect x="1073.0" y="584.6" width="11" height="23.4" rx="1.5" fill="#4493f8"/>
+<rect x="1090.7" y="584.5" width="11" height="23.5" rx="1.5" fill="#4493f8"/>
+<rect x="1108.4" y="595.8" width="11" height="12.2" rx="1.5" fill="#656c76"/>
+<line x1="236" y1="591.7" x2="1176" y2="591.7" stroke="#d29922" stroke-width="1.5" stroke-dasharray="5 4"/>
+<path d="M291.2 616 V622 H1103.1 V616" fill="none" stroke="#9198a1" stroke-width="1.5"/>
+<text x="697.1" y="641" font-size="14" text-anchor="middle" fill="#9198a1">motion window, frames 15-60</text>
+<line x1="298.1" y1="660" x2="298.1" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="298.1" y="682" font-size="14" text-anchor="middle" fill="#9198a1">15</text>
+<line x1="386.8" y1="660" x2="386.8" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="386.8" y="682" font-size="14" text-anchor="middle" fill="#9198a1">20</text>
+<line x1="475.4" y1="660" x2="475.4" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="475.4" y="682" font-size="14" text-anchor="middle" fill="#9198a1">25</text>
+<line x1="564.1" y1="660" x2="564.1" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="564.1" y="682" font-size="14" text-anchor="middle" fill="#9198a1">30</text>
+<line x1="652.8" y1="660" x2="652.8" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="652.8" y="682" font-size="14" text-anchor="middle" fill="#9198a1">35</text>
+<line x1="741.5" y1="660" x2="741.5" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="741.5" y="682" font-size="14" text-anchor="middle" fill="#9198a1">40</text>
+<line x1="830.2" y1="660" x2="830.2" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="830.2" y="682" font-size="14" text-anchor="middle" fill="#9198a1">45</text>
+<line x1="918.8" y1="660" x2="918.8" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="918.8" y="682" font-size="14" text-anchor="middle" fill="#9198a1">50</text>
+<line x1="1007.5" y1="660" x2="1007.5" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="1007.5" y="682" font-size="14" text-anchor="middle" fill="#9198a1">55</text>
+<line x1="1096.2" y1="660" x2="1096.2" y2="666" stroke="#9198a1" stroke-width="1.5"/>
+<text x="1096.2" y="682" font-size="14" text-anchor="middle" fill="#9198a1">60</text>
+<text x="1176" y="704" font-size="14" text-anchor="end" fill="#9198a1">frame number (1 frame = 33 ms)</text>
+</svg>
