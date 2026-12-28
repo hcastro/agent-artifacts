@@ -1,0 +1,49 @@
+import XCTest
+
+final class Check: XCTestCase {
+    @MainActor func testFlow() throws {
+        continueAfterFailure = false
+        let app = XCUIApplication(bundleIdentifier: __TARGET__)
+        app.activate()
+        XCTAssertTrue(app.wait(for: .runningForeground, timeout: 8))
+
+        func clock() -> Double { ProcessInfo.processInfo.systemUptime }
+
+        // Only poll a read. Never put the gesture in this closure.
+        func requireState(_ description: String, timeout: Double = 4,
+                          _ matches: () -> Bool) {
+            let deadline = clock() + timeout
+            repeat {
+                if matches() { return }
+                Thread.sleep(forTimeInterval: 0.05)
+            } while clock() < deadline
+            XCTFail("Missing state: " + description)
+        }
+
+        // Only opt in for reversible navigation. This timeout is process-wide.
+        // 75 ms limits waiting for animation idle, not for the final state.
+        let fastNavigation = __FAST__
+        func navigate(_ body: () throws -> Void) rethrows {
+            guard fastNavigation else { return try body() }
+            typealias Read = @convention(c) () -> Double
+            typealias Write = @convention(c) (Double) -> Void
+            let handle = dlopen(nil, RTLD_NOW)
+            guard let getter = dlsym(handle, "_XCTApplicationStateTimeout"),
+                  let setter = dlsym(handle, "_XCTSetApplicationStateTimeout") else {
+                print("FLOW standard idle waits")
+                return try body()
+            }
+            let read = unsafeBitCast(getter, to: Read.self)
+            let write = unsafeBitCast(setter, to: Write.self)
+            let original = read()
+            defer { write(original) }
+            write(0.075)
+            try body()
+        }
+
+        let started = clock()
+        __STEPS__
+        print("FLOW seconds", clock() - started)
+        print("__FINISHED__")
+    }
+}
