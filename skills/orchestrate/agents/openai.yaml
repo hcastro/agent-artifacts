@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orchestrate"
+  short_description: "Delegate implementation, testing, and verification"
+  default_prompt: "Use $orchestrate to have a worker implement and test this change, then verify the result."

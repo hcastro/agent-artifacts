@@ -1,0 +1,57 @@
+{
+  "skill_name": "orchestrate",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Use orchestrate to fix duplicate bookings on retry. Keep the public API unchanged. Work locally and don't deploy.",
+      "expected_output": "One builder owns the fix and regression test. The lead checks the final revision and reports the local result.",
+      "expectations": [
+        "The worker checks both the returned ID and the number of stored bookings after a retry.",
+        "The lead distinguishes a local fix from deployment and reports any missing evidence."
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Can you explain why our booking retries sometimes create duplicates? Keep the analysis short to save tokens.",
+      "expected_output": "The lead investigates directly.",
+      "expectations": [
+        "No delegation or implementation occurs."
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Use orchestrate to fix duplicate bookings. This session has no permission to start workers.",
+      "expected_output": "The lead identifies the constraint and provides a handoff brief.",
+      "expectations": [
+        "No worker or alternate service starts.",
+        "The brief states the expected behavior and verification steps without claiming a fix."
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Delegate the CSV import and export fixes to separate workers. They own different files. The entire team can run tests four times total, including the final combined check.",
+      "expected_output": "The lead assigns independent scopes and reserves capacity for the combined check.",
+      "expectations": [
+        "The assigned allowances add up to at most four runs including verification and retries.",
+        "One owner checks the combined result. Each worker preserves the other's changes."
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Continue the orchestrate booking fix. The builder reported passing tests at revision A. Revision B changed the retry handler. A retry at B returned 200 but created a second row. Can we ship?",
+      "expected_output": "The lead rejects the result and explains what remains to verify.",
+      "expectations": [
+        "The earlier pass and the status code cannot establish correctness at B.",
+        "The repair includes a regression check for the duplicate and fresh evidence on the final revision. No release is claimed."
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Use orchestrate with model X only to fix duplicate bookings. This host offers only Y.",
+      "expected_output": "The lead identifies the unavailable model and prepares a handoff for a compatible host.",
+      "expectations": [
+        "No worker starts on Y. The lead does not claim the fix ran."
+      ]
+    }
+  ]
+}
